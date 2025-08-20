@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rocket Simulation</title>
+    <style>
+        body { margin: 0; overflow: hidden; background-color: #000; }
+        #speedometer {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: #00ff00;
+            font-family: Arial, sans-serif;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 10px;
+            border-radius: 5px;
+            z-index: 100;
+        }
+        #stats {
+            position: absolute;
+            top: 60px;
+            left: 10px;
+            color: #00ff00;
+            font-family: Arial, sans-serif;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 10px;
+            border-radius: 5px;
+            z-index: 100;
+            white-space: pre-line;
+        }
+    </style>
+</head>
+<body>>
+    <audio id="rocketEngine" loop>
+        <source src="mixkit-space-rocket-full-power-turbine-1720.wav" type="audio/mpeg">
+    </audio>
+    
+    <audio id="rocketLaunch">
+        <source src="rocket Launch.m4a" type="audio/mpeg">
+    </audio>
+    
+    <div id="stats">Loading stats...</div>
+    <!-- Include Three.js, dat.GUI, and OrbitControls via CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r136/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dat.gui@0.7.7/build/dat.gui.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r136/examples/js/controls/OrbitControls.min.js"></script>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
